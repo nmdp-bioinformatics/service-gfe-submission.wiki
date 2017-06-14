@@ -31,3 +31,4 @@ In the example above all of the features for HLA-A were found in the sequence. I
 * [A gene feature enumeration approach for describing HLA allele polymorphism](http://www.sciencedirect.com/science/article/pii/S019888591500453X?via%3Dihub)
 * [Public version of service: gfe.b12x.org](http://gfe.b12x.org/)
 * [Further documentation](http://service-gfe-submission.readthedocs.io/en/latest/index.html)
+* [IGDAWG Website](http://igdawg.org/enumeration.html)
