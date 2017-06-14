@@ -1,1 +1,11 @@
 ### Required Installations
+* An Integrated Development Environment (IDE) of your choice eg. Netbeans, Eclipse, IntelliJ, Atom, etc. if you wish to modify or contribute to the code base.
+* [Java JDK7 or 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* [Git](https://git-scm.com/downloads)
+* [Perl](http://www.python.org/)
+  * Make sure you have _libssl-dev_ installed otherwise _Moose_ and _Log4j_ will fail to install properly
+* [Docker](https://www.docker.com/get-docker)
+* Annotation Pipeline
+  * Can be installed from file available in docker directory
+* NGS-tools 
+  * Can be installed from file available in docker directory
