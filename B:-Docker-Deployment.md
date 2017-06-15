@@ -27,4 +27,6 @@ docker run -d --name service-gfe-submission -p 8080:5050 nmdpbioinformatics/serv
 You can ensure the docker container was executed successfully by issuing the ```docker ps -a``` command and looking for a container labeled _service-gfe-submission_.
 **Note:** If you cloned the repo and built the image instead of pulling it you will need to truncate the image name in the above run command to be just _service-gfe-submission_.
 
-The service should then be accessible at [https://localhost:8080/](https://localhost:8080/).
+The service should then be accessible at [https://localhost:8080/](https://localhost:8080/)
+
+For more detailed information regarding Docker deployment for development and production purposes check out [http://service-gfe-submission.readthedocs.io/en/latest/docker.html](http://service-gfe-submission.readthedocs.io/en/latest/docker.html)
