@@ -33,6 +33,8 @@ In the example above all of the features for HLA-A were found in the sequence. I
 * [More detailed documentation on GFE service](http://service-gfe-submission.readthedocs.io/en/latest/index.html)
 * [IGDAWG Website](http://igdawg.org/enumeration.html)
 * [Feature service](https://feature.nmdp-bioinformatics.org/)
+* [Clustal](http://www.clustal.org/omega/#Download)
+* [Nextflow](https://www.nextflow.io/)
 * [https://bioinformatics.bethematchclinical.org/](https://bioinformatics.bethematchclinical.org/)
 * [https://github.com/nmdp-bioinformatics/HSA](https://github.com/nmdp-bioinformatics/HSA)
 * [https://github.com/nmdp-bioinformatics/service-feature](https://github.com/nmdp-bioinformatics/service-feature)
