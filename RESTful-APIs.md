@@ -100,6 +100,7 @@ Error{
     type (string, optional),
     version (string)
 }
+```
 ***
 For a more detailed description of the GFE Submission Service RESTful API refer to [http://service-gfe-submission.readthedocs.io/en/latest/restcalls.html#](http://service-gfe-submission.readthedocs.io/en/latest/restcalls.html#)
 
