@@ -5,6 +5,7 @@
 * [Perl](http://www.python.org/)
   * Make sure you have _libssl-dev_ installed otherwise _Moose_ and _Log4j_ will fail to install properly
 * [Docker](https://www.docker.com/get-docker)
+* [Nextflow](https://www.nextflow.io/)
 * Annotation Pipeline
   * Can be installed from file available in docker directory
 * NGS-tools 
