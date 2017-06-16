@@ -30,3 +30,5 @@ You can ensure the docker container was executed successfully by issuing the ```
 The service should then be accessible at [https://localhost:8080/](https://localhost:8080/)
 
 For more detailed information regarding Docker deployment for development and production purposes check out [http://service-gfe-submission.readthedocs.io/en/latest/docker.html](http://service-gfe-submission.readthedocs.io/en/latest/docker.html)
+
+More information on the publicly available docker image is available here [https://hub.docker.com/r/nmdpbioinformatics/service-gfe-submission/](https://hub.docker.com/r/nmdpbioinformatics/service-gfe-submission/)
