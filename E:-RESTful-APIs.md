@@ -112,7 +112,7 @@ The response from the hml API is either a SubjectData object or an error object.
 ***
 #### /flowhml
 RESPONSE:
-This API does the same as hml API but it runs significantly faster and the structure object for each feature will not be returned. The response from the flowhml API is either a SubjectData object or an error object. The Subject object id will be the subject ids in the HML file. The type parameter allows you to specify either JSON or HML output. The default for type is JSON. If you chose HML as the output then the GFE annotation will be included within typing element in the HML file as a new allele-assignment.
+This API does the same as hml API but it runs significantly faster and the structure object for each feature will not be returned.
 ***
 #### ERROR OBJECT
 RESPONSE:
