@@ -7,7 +7,7 @@ docker logs -f service-gfe-submission
 You can terminate the logs the with Control-c.
 
 ### Managing Images and Containers
-If you wish to stop and delete a running docker container or simply delete a currently stopped docker container issue the ```docker ps -a``` command to list all of the containers on your machine, stopped or running. Copy the container IDs you wish to delete and run the following command
+If you wish to stop and delete a running docker container or simply delete a currently stopped docker container issue the ```docker ps -a``` command to list all of the containers on your machine, stopped or running. Copy the container IDs you wish to delete and run the following commands.
 ```
 docker kill {Container IDs separated by blank space}
 docker rm {Container IDs separated by blank space}
