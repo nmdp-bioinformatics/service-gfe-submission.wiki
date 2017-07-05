@@ -12,6 +12,7 @@ git clone https://github.com/nmdp-bioinformatics/service-gfe-submission.git
 cd service-gfe-submission/client-perl
 ```
 You should see the _Makefile.PL_ file following an ```ls``` command
+
 3. Install the cpanm and all the perl dependencies
 ```
 curl -LO http://xrl.us/cpanm && perl cpanm --notest --installdeps .
